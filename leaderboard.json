@@ -1,0 +1,146 @@
+[
+  {
+    "team": "Team SCARY 19",
+    "kills": 198,
+    "pos_points": 16,
+    "total_points": 214,
+    "eliminated": false,
+    "rank": 1
+  },
+  {
+    "team": "DEATH ROAR ESPORTS 3",
+    "kills": 46,
+    "pos_points": 15,
+    "total_points": 61,
+    "eliminated": false,
+    "rank": 2
+  },
+  {
+    "team": "OWN STAND 14",
+    "kills": 23,
+    "pos_points": 13,
+    "total_points": 36,
+    "eliminated": false,
+    "rank": 3
+  },
+  {
+    "team": "team escobar 15",
+    "kills": 18,
+    "pos_points": 12,
+    "total_points": 30,
+    "eliminated": false,
+    "rank": 4
+  },
+  {
+    "team": "TEAM RESURGENCE 6",
+    "kills": 20,
+    "pos_points": 4,
+    "total_points": 24,
+    "eliminated": false,
+    "rank": 5
+  },
+  {
+    "team": "Team ScoutOp 7",
+    "kills": 16,
+    "pos_points": 7,
+    "total_points": 23,
+    "eliminated": false,
+    "rank": 6
+  },
+  {
+    "team": "TEAM ZODIAC 4",
+    "kills": 16,
+    "pos_points": 4,
+    "total_points": 20,
+    "eliminated": false,
+    "rank": 7
+  },
+  {
+    "team": "4MV 10",
+    "kills": 11,
+    "pos_points": 8,
+    "total_points": 19,
+    "eliminated": false,
+    "rank": 8
+  },
+  {
+    "team": "Free kills hai bro 18",
+    "kills": 9,
+    "pos_points": 3,
+    "total_points": 12,
+    "eliminated": false,
+    "rank": 9
+  },
+  {
+    "team": "Howlers 9",
+    "kills": 8,
+    "pos_points": 4,
+    "total_points": 12,
+    "eliminated": false,
+    "rank": 10
+  },
+  {
+    "team": "RAGNAROK 11",
+    "kills": 8,
+    "pos_points": 0,
+    "total_points": 8,
+    "eliminated": true,
+    "rank": 11
+  },
+  {
+    "team": "Lesbo lessgo 16",
+    "kills": 4,
+    "pos_points": 4,
+    "total_points": 8,
+    "eliminated": true,
+    "rank": 12
+  },
+  {
+    "team": "4AT 5",
+    "kills": 6,
+    "pos_points": 0,
+    "total_points": 6,
+    "eliminated": false,
+    "rank": 13
+  },
+  {
+    "team": "Los pollos hermanos 12",
+    "kills": 5,
+    "pos_points": 1,
+    "total_points": 6,
+    "eliminated": false,
+    "rank": 14
+  },
+  {
+    "team": "R-213 13",
+    "kills": 3,
+    "pos_points": 0,
+    "total_points": 3,
+    "eliminated": false,
+    "rank": 15
+  },
+  {
+    "team": "Death Reapers 8",
+    "kills": 1,
+    "pos_points": 2,
+    "total_points": 3,
+    "eliminated": false,
+    "rank": 16
+  },
+  {
+    "team": "IND 17",
+    "kills": 1,
+    "pos_points": 2,
+    "total_points": 3,
+    "eliminated": false,
+    "rank": 17
+  },
+  {
+    "team": "Team IVY 20",
+    "kills": 1,
+    "pos_points": 0,
+    "total_points": 1,
+    "eliminated": false,
+    "rank": 18
+  }
+]
